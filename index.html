@@ -60,6 +60,15 @@ nav a:hover{color:var(--cream)}
 /* temple-steps divider, drawn from the logo */
 .steps{display:block;width:100%;height:36px;color:var(--gold-dim);margin-block:8px}
 
+.subbox{border:1px solid var(--gold-dim);border-radius:4px;padding:24px;margin-bottom:28px;max-width:40em}
+.subbox h3{font-size:1.35rem;margin:0 0 6px}
+.subbox p{margin:0 0 14px;color:var(--muted)}
+.subform{display:flex;flex-wrap:wrap;gap:10px}
+.subform input[type=email],.subform input[type=text]{flex:1 1 220px;min-width:0;padding:12px 14px;border:1px solid var(--gold-dim);border-radius:2px;background:rgba(255,255,255,.06);color:var(--cream);font:inherit}
+.subform input::placeholder{color:var(--muted)}
+.subform .btn{cursor:pointer;font:inherit}
+.subbox .subok{display:none;margin-top:12px;color:var(--gold);font-weight:500}
+.subbox .subok.show{display:block}
 section{padding-block:56px}
 .head{max-width:40em;margin-bottom:32px}
 .head h2{font-size:clamp(1.9rem,5vw,2.8rem);font-weight:600}
@@ -213,6 +222,7 @@ footer{margin-top:40px}
     <a href="#gerb"><span class="hy">Տոհմական գերբ</span><span class="en">Family emblem</span></a>
     <a href="#tur"><span class="hy">Տուրեր</span><span class="en">Tours</span></a>
     <a href="#hexinak"><span class="hy">Հեղինակը</span><span class="en">The author</span></a>
+    <a href="#bazhanord"><span class="hy">Բաժանորդագրվել</span><span class="en">Subscribe</span></a>
     <a href="#kap"><span class="hy">Կապ</span><span class="en">Contact</span></a>
   </nav>
   <div class="lang" role="group" aria-label="Լեզու / Language">
@@ -457,7 +467,24 @@ footer{margin-top:40px}
 
 <section id="kap" aria-labelledby="h-contact">
   <div class="head"><h2 id="h-contact"><span class="hy">Կապ և նորություններ</span><span class="en">Contact and news</span></h2></div>
-  <div class="links">
+  <div class="subbox" id="bazhanord">
+    <h3><span class="hy">Բաժանորդագրվել նորություններին</span><span class="en">Subscribe to news</span></h3>
+    <p><span class="hy">Գրիր անունդ և էլ. հասցեդ, և առաջինը կիմանաս նոր գրքերի, խաղերի և երգերի մասին։</span><span class="en">Leave your name and email to be the first to hear about new books, games and songs.</span></p>
+    <form class="subform" action="https://formsubmit.co/maronagapetyan@gmail.com" method="POST">
+      <input type="hidden" name="_subject" value="Նոր բաժանորդ՝ vemstudio.am">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_next" value="https://vemstudio.am/?subscribed=1#bazhanord">
+      <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+      <input type="text" name="Անուն" placeholder="Անուն / Name" autocomplete="name" aria-label="Անուն / Name">
+      <input type="email" name="email" required placeholder="Էլ. հասցե / Email" autocomplete="email" aria-label="Էլ. հասցե / Email">
+      <button class="btn solid" type="submit"><span class="hy">Բաժանորդագրվել</span><span class="en">Subscribe</span></button>
+    </form>
+    <p class="subok" id="subok"><span class="hy">Շնորհակալություն, դու բաժանորդագրված ես 🤍</span><span class="en">Thank you, you are subscribed 🤍</span></p>
+  </div>
+    <div class="links">
+    <a class="link" href="https://www.facebook.com/vemstudio.am" target="_blank" rel="noopener"><span><strong>Facebook</strong><span class="sub"><span class="hy">«Վեմստուդիո» էջը</span><span class="en">The Vemstudio page</span></span></span><svg viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 15L15 7M8 7h7v7"/></svg></a>
+    <a class="link" href="mailto:maronagapetyan@gmail.com"><span><strong><span class="hy">Էլ. փոստ</span><span class="en">Email</span></strong><span class="sub">maronagapetyan@gmail.com</span></span><svg viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 15L15 7M8 7h7v7"/></svg></a>
     <a class="link" href="tel:+37493084103"><span><strong><span class="hy">Հեռախոս</span><span class="en">Phone</span></strong><span class="sub">093 084 103 · 033 084 103</span></span><svg viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 15L15 7M8 7h7v7"/></svg></a>
     <a class="link" href="https://www.instagram.com/vem369369/" target="_blank" rel="noopener"><span><strong>Instagram</strong><span class="sub">@vem369369</span></span><svg viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 15L15 7M8 7h7v7"/></svg></a>
     <a class="link" href="https://www.youtube.com/channel/UCSrScgsnIDTKm9U0f15CzBQ" target="_blank" rel="noopener"><span><strong>YouTube</strong><span class="sub"><span class="hy">«Վեմստուդիո» ալիքը</span><span class="en">The Vemstudio channel</span></span></span><svg viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M7 15L15 7M8 7h7v7"/></svg></a>
@@ -476,6 +503,7 @@ footer{margin-top:40px}
 </div>
 
 <script>
+try{if(/subscribed=1/.test(location.search)){document.getElementById("subok").classList.add("show")}}catch(e){}
 (function(){
   var meta = {
     hy:{title:"ՎԵՄ Ստուդիո", desc:"ՎԵՄ Ստուդիո — գրքեր, մանկական երգեր, հեքիաթներ և խաղեր Մարո Նահապետյանից", nav:"Բաժիններ"},
